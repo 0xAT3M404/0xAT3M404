@@ -6,7 +6,7 @@
 
 ### SOFTWARE ENGINEERING STUDENT · CYBERSECURITY ENTHUSIAST
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&weight=bold&size=18&duration=2800&pause=900&color=C9D1D9&center=true&vCenter=true&width=650&lines=ENTERING+THE+WORLD+OF+CODE...;BUILDING+SYSTEMS+AND+SECURING+THEM;LEARN.+BUILD.+BREAK.+IMPROVE." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=bold&size=18&duration=2800&pause=900&color=C9D1D9&center=true&vCenter=true&width=650&lines=ENTERING+THE+WORLD+OF+CODE...;BUILDING+SYSTEMS+AND+SECURING+THEM;LEARN.+BUILD.+BREAK.+IMPROVE." alt="Typing SVG" />
 
 ![Pixel theme](https://img.shields.io/badge/REALM-HUECO_MUNDO-171923?style=for-the-badge&labelColor=303447)
 ![Status](https://img.shields.io/badge/STATUS-TRAINING-9DA7C2?style=for-the-badge&labelColor=171923)
@@ -64,7 +64,9 @@ I enjoy learning by building projects, experimenting with technologies, and solv
 
 <div align="center">
 
-[![SecureShip](https://img.shields.io/badge/PROJECT-SecureShip-24283B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/archnemesis69)
+[![SecureShip](https://img.shields.io/badge/PROJECT-SecureShip-24283B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xAT3M404/<REPO_NAME>)
+
+*TODO: Describe what SecureShip does.*
 
 </div>
 
@@ -74,10 +76,10 @@ More projects and experiments will be added here as they become ready to share.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=archnemesis69&show_icons=true&hide_border=true&bg_color=171923&title_color=C9D1D9&text_color=9DA7C2&icon_color=8FA3BF" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=archnemesis69&layout=compact&hide_border=true&bg_color=171923&title_color=C9D1D9&text_color=9DA7C2" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=0xAT3M404&show_icons=true&hide_border=true&bg_color=171923&title_color=C9D1D9&text_color=9DA7C2&icon_color=8FA3BF" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xAT3M404&layout=compact&hide_border=true&bg_color=171923&title_color=C9D1D9&text_color=9DA7C2" alt="Most used languages" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=archnemesis69&hide_border=true&background=171923&ring=9DA7C2&fire=C9D1D9&currStreakLabel=C9D1D9&sideLabels=9DA7C2&dates=7E879F" alt="GitHub contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=0xAT3M404&hide_border=true&background=171923&ring=9DA7C2&fire=C9D1D9&currStreakLabel=C9D1D9&sideLabels=9DA7C2&dates=7E879F" alt="GitHub contribution streak" />
 
 </div>
 
@@ -85,7 +87,9 @@ More projects and experiments will be added here as they become ready to share.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-archnemesis69-171923?style=for-the-badge&logo=github&logoColor=white)](https://github.com/archnemesis69)
+[![GitHub](https://img.shields.io/badge/GITHUB-0xAT3M404-171923?style=for-the-badge&logo=github&logoColor=white&labelColor=303447)](https://github.com/0xAT3M404)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-TODO-171923?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=303447)](TODO)
+[![Email](https://img.shields.io/badge/EMAIL-TODO-171923?style=for-the-badge&logo=gmail&logoColor=white&labelColor=303447)](TODO)
 
 </div>
 
