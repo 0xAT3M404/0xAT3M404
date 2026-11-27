@@ -6,10 +6,16 @@
 
 ### SOFTWARE ENGINEERING STUDENT · CYBERSECURITY ENTHUSIAST
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=bold&size=18&duration=2800&pause=900&color=C9D1D9&center=true&vCenter=true&width=650&lines=ENTERING+THE+WORLD+OF+CODE...;BUILDING+SYSTEMS+AND+SECURING+THEM;LEARN.+BUILD.+BREAK.+IMPROVE." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=bold&size=18&duration=2800&pause=900&color=C9D1D9&center=true&vCenter=true&width=650&height=40&v=2&lines=ENTERING+THE+WORLD+OF+CODE...;BUILDING+SYSTEMS+AND+SECURING+THEM;LEARN.+BUILD.+BREAK.+IMPROVE." alt="Entering the world of code. Building systems and securing them. Learn. Build. Break. Improve." />
 
-![Pixel theme](https://img.shields.io/badge/REALM-HUECO_MUNDO-171923?style=for-the-badge&labelColor=303447)
+![Realm](https://img.shields.io/badge/REALM-HUECO_MUNDO-171923?style=for-the-badge&labelColor=303447)
+![Base](https://img.shields.io/badge/BASE-TUNISIA-171923?style=for-the-badge&labelColor=303447)
 ![Status](https://img.shields.io/badge/STATUS-TRAINING-9DA7C2?style=for-the-badge&labelColor=171923)
+
+<!--
+OPTIONAL: if you are looking for internships, uncomment the badge below.
+![Open to](https://img.shields.io/badge/OPEN_TO-INTERNSHIPS-8FA3BF?style=for-the-badge&labelColor=171923)
+-->
 
 </div>
 
@@ -30,6 +36,12 @@
 I'm a software engineering student interested in understanding how systems work — from writing applications to exploring the infrastructure and security behind them.
 
 I enjoy learning by building projects, experimenting with technologies, and solving technical problems.
+
+<!--
+OPTIONAL: add your university and spoken languages, then uncomment.
+**Studying:** YOUR UNIVERSITY / PROGRAM
+**Languages:** Arabic · French · English
+-->
 
 ## `02 // CURRENT MISSION`
 
@@ -60,15 +72,25 @@ I enjoy learning by building projects, experimenting with technologies, and solv
   <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,terraform,aws,git,github,githubactions" alt="Linux, Docker, Kubernetes, Terraform, AWS, Git, GitHub and GitHub Actions" />
 </p>
 
+<!--
+OPTIONAL: add a security row once you are comfortable listing these.
+Edit the names to match what you actually use.
+
+**Security & Networking**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-171923?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-171923?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-171923?style=for-the-badge&logoColor=white)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-171923?style=for-the-badge&logo=tryhackme&logoColor=white)
+-->
+
 ## `04 // PROJECT ARCHIVE`
 
-<div align="center">
+<!-- TODO: replace the link below with your actual SecureShip repo URL and fill in the description. -->
 
-[![SecureShip](https://img.shields.io/badge/PROJECT-SecureShip-24283B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xAT3M404/<REPO_NAME>)
-
-*TODO: Describe what SecureShip does.*
-
-</div>
+| PROJECT | DESCRIPTION |
+|:--|:--|
+| [**SecureShip**](https://github.com/0xAT3M404?tab=repositories) | Work in progress — details coming soon. |
 
 More projects and experiments will be added here as they become ready to share.
 
@@ -88,8 +110,13 @@ More projects and experiments will be added here as they become ready to share.
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GITHUB-0xAT3M404-171923?style=for-the-badge&logo=github&logoColor=white&labelColor=303447)](https://github.com/0xAT3M404)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-TODO-171923?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=303447)](TODO)
-[![Email](https://img.shields.io/badge/EMAIL-TODO-171923?style=for-the-badge&logo=gmail&logoColor=white&labelColor=303447)](TODO)
+
+<!--
+OPTIONAL: uncomment and replace YOUR-LINKEDIN-ID and YOUR-EMAIL.
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-171923?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=303447)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT-171923?style=for-the-badge&logo=gmail&logoColor=white&labelColor=303447)](mailto:YOUR-EMAIL)
+-->
 
 </div>
 
