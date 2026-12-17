@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/hueco-mundo-pixel-art.gif" width="100%" alt="Pixel-art scene with a mysterious character in a dark fantasy setting" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Med Aziz Fadhel — Software Engineering & Cybersecurity">
+</picture>
 
 <br>
 
@@ -60,7 +63,7 @@ OPTIONAL: add your university and spoken languages, then uncomment.
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/0xAT3M404.png" width="170" alt="Med Aziz Fadhel GitHub Avatar" style="border-radius:50%;">
+<img src="assets/hueco-mundo-pixel-art.gif" width="170" alt="Pixel-art scene with a mysterious character in a dark fantasy setting" style="border-radius:50%; object-fit:cover; aspect-ratio:1/1;">
 
 <br><br>
 
